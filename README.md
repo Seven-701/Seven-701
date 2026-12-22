@@ -12,7 +12,7 @@ Hi, I'm **XiuXiu** — a Computer Science student building desktop multi-agent w
 
 ---
 
-### 代表项目 · Featured Project
+### 代表项目 · Featured Projects
 
 <table>
   <tr>
@@ -30,6 +30,21 @@ Hi, I'm **XiuXiu** — a Computer Science student building desktop multi-agent w
       在 Windows 桌面上通过蜂窝画布协同管理多个 AI 团队。接入 Codex、Claude Code、Gemini CLI、Antigravity CLI、本地模型与兼容 API，支持任务编排、分工确认、技能挂载、MCP 工具与跨公司联动。
       <br>
       <sub>Windows x64 desktop workspace for coordinating AI teams on a visual honeycomb canvas — Electron · Node.js · SQLite · MCP.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="88" align="center" valign="middle">
+      <img src="./assets/asterism-icon.svg" width="58" alt="星群 Asterism">
+    </td>
+    <td>
+      <strong>星群 · Asterism</strong>
+      &nbsp;
+      <img src="https://img.shields.io/badge/Private-Repo-6366f1?style=flat-square" alt="Private">
+      <img src="https://img.shields.io/badge/Single--File-HTML5_Canvas-334155?style=flat-square" alt="Single-File HTML5 Canvas">
+      <br>
+      一键操控的轨道星空独立小游戏。脱离当前轨道、飘入下一颗星的引力，在夜空中一星一笔绘出并命名属于你的星座。零依赖单文件实现，集成程序化星空渲染与 Web Audio 音效。
+      <br>
+      <sub>One-button orbital constellation game built in a zero-dependency single HTML5 file — Canvas · Web Audio · Generative Constellations.</sub>
     </td>
   </tr>
 </table>

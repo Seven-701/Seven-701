@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Asterism icon">
+  <defs>
+    <radialGradient id="sky" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0%" stop-color="#1b1846"/>
+      <stop offset="100%" stop-color="#07061a"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c7d2fe" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffcf4b" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="url(#sky)" stroke="#a5b4fc" stroke-opacity="0.28" stroke-width="2"/>
+  <ellipse cx="60" cy="60" rx="40" ry="22" transform="rotate(-24 60 60)" fill="none" stroke="url(#arc)" stroke-width="2" stroke-dasharray="3 4"/>
+  <polyline points="29,76 48,46 72,56 90,38" fill="none" stroke="#ece8ff" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="76" r="3.2" fill="#c7d2fe"/>
+  <circle cx="48" cy="46" r="4.5" fill="#ece8ff"/>
+  <circle cx="72" cy="56" r="3.4" fill="#c7d2fe"/>
+  <circle cx="90" cy="38" r="5" fill="#ffcf4b"/>
+  <circle cx="90" cy="38" r="10" fill="#ffcf4b" opacity="0.22"/>
+</svg>
